@@ -209,9 +209,9 @@ For example, the resource path "AddPerson" will add a person record to the EMPI.
 
 ## **The Person Query Resource**
 
-Like the Person Manager Resource, the Web Application Description Language (WADL) (which is a machine-readable XML description of HTTP-based web services)document for the Person Query Resource. Below is the high level documentation of all the methods exposed via the Person Manager Resource in XML format:
+Like the Person Manager Resource, the Web Application Description Language (WADL) (which is a machine-readable XML description of HTTP-based web services)document for the Person Query Resource. Below is the high level documentation of all the methods exposed via the Person Query Resource in XML format:
 
- <resource path="/person-query-resource">
+ "<resource path="/person-query-resource">
             <resource path="/getPersonLinks">
                 <method id="getPersonLinks" name="POST">
                     <request>
@@ -525,6 +525,6 @@ Like the Person Manager Resource, the Web Application Description Language (WADL
                     </response>
                 </method>
             </resource>
-        </resource>
+        </resource>"
 
 While the Person Manager Resource is used to insert data/information into the EMPI system,the Person Query Resource as the name implies is used to obtain/retrieve information from the EMPI system. For example the method "getPersonLinks" will return all the person links associated with the person whose record is passed as a parameter. For further information on the lists of methods for the Person Query Resource, visit: http://www.openempi.org/confluence/display/openempi/Person+Query+Resource+Documentation
