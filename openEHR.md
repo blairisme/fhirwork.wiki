@@ -81,3 +81,11 @@ The above code will produce a result in an XML format as shown below:
  </compositionIndex>  
 ... 
 </list>`
+
+
+Reference: 
+https://www.slideshare.net/pablitox/design-and-implementation-of-clinical-databases-using-openehr?from_action=save
+
+http://www.openempi.org/confluence/display/openempi227/Query+Client+Registry+for+Patient+Information+By+Demographic+Attributes
+https://openehr.atlassian.net/wiki/spaces/spec/pages/4915244/Archetype+Query+Language+Description
+
