@@ -1,6 +1,6 @@
 
 ## **Introduction**
-Even though FHIR only supports Level 2 of the RSET Maturity model, it is described as a RESTful specification based on common industry level of the term REST. FHIR is reliant on the standardisation of interfaces and resource structures which important in ensuring the consistent interoperability across different systems. 
+Even though FHIR only supports Level 2 of the REST Maturity model, it is described as a RESTful specification based on common industry level of the term REST. FHIR is reliant on the standardisation of interfaces and resource structures which important in ensuring the consistent interoperability across different systems. 
 The FHIR resources are describe as set of operations which are referred as interactions by the API on resources where each resource instances are manged in collection of their type. These interactions are defined in three categories namely Instant Level Interactions, Type Level Interactions and the Whole System Interactions. Below are the examples of each Interactions:
 
 **Instance Level Interactions**
