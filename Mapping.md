@@ -15,7 +15,7 @@ structures. For example if the root of the tree/the name of the class
 is "blood pressure" there can be a leaf node called "cystic blood pressure"
 which is a type of blood pressure.
 
-## Annotation Query Language (AQL):
+## Archetype Query Language (AQL):
 A declarative query language developed specifically for expressing queries used for searching and retrieving the clinical data found in archetype-based EHRs. It is applied to the openEHR EHR Reference Model (RM) and the openEHR clinical archetypes, but the syntax is independent of applications, programming languages, system environment, and storage models. The minimum requirement for data to be querying with AQL (including with archetype structures and terminology) is for the data to be marked at a fine granularity with the appropriate archetype codes and terminology codes. This may be native openEHR-structured data, or legacy system data to which the relevant data markers (mainly archetype paths and terminology codes) have been added. Unlike other query languages, such as SQL or XQuery, AQL expresses the queries at the archetype level, i.e. semantic level, other than at the data instance level. This is the key in achieving sharing queries across system boundaries or enterprise boundaries.
 
 Reference: https://www.openehr.org/releases/QUERY/latest/docs/AQL/AQL.html
