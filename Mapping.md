@@ -24,3 +24,6 @@ There is an awkward mismatch between FHIR and OpenEHR objects. We want to allow
 a mapping between these two in order to make use of FHIR's data visualization tools.
 To achieve this we need to come up with a configurable and scalable mapper that 
 translates FHIR queries into AQL queries in order to retrieve data from OpenEHR.
+
+
+![](https://imgur.com/a/HXq1U)
