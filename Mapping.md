@@ -26,4 +26,5 @@ To achieve this we need to come up with a configurable and scalable mapper that
 translates FHIR queries into AQL queries in order to retrieve data from OpenEHR.
 
 
-![](https://imgur.com/a/HXq1U)
+![](https://imgur.com/LNNdfra)
+
