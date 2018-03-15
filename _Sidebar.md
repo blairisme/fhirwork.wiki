@@ -11,5 +11,5 @@
 **Testing**
 * [Unit Testing](https://github.com/blairisme/fhirwork/wiki/Unit-Testing)
 * [Integration Testing](https://github.com/blairisme/fhirwork/wiki/Integration-Testing)
-* [Manual Testing](https://github.com/blairisme/fhirwork/Manual-Testing)
-* [Performance Testing](https://github.com/blairisme/fhirwork/Performance-Testing)
+* [Manual Testing](https://github.com/blairisme/fhirwork/wiki/Manual-Testing)
+* [Performance Testing](https://github.com/blairisme/fhirwork/wiki/Performance-Testing)
