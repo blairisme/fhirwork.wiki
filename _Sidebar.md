@@ -1,8 +1,8 @@
 **[Home](https://github.com/blairisme/fhirwork/wiki)**
 
 **Getting Started**
-* [Running the System]([Getting Started](https://github.com/blairisme/fhirwork/wiki/Getting-Started)
-* [Configuring the System]([Getting Started](https://github.com/blairisme/fhirwork/wiki/Getting-Started)
+* [Running the System](https://github.com/blairisme/fhirwork/wiki/Getting-Started)
+* [Configuring the System](https://github.com/blairisme/fhirwork/wiki/Getting-Started)
 
 **Development**
 * [Development](https://github.com/blairisme/fhirwork/wiki/Development)
